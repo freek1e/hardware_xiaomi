@@ -4,7 +4,7 @@
 // SPDX-License-Identifier: Apache-2.0
 //
 
-phony {
+/*phony {
     name: "XiaomiEuicc",
     required: [
         "EuiccPolicy",
@@ -16,3 +16,4 @@ runtime_resource_overlay {
     name: "EuiccPolicyXiaomi",
     product_specific: true,
 }
+*/
